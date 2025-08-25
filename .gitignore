@@ -1,0 +1,8 @@
+eduai-env/
+__pycache__/
+*.pyc
+*.pkl
+/.mypy_cache
+/.pytest_cache
+workdir/
+.env
